@@ -1,0 +1,1 @@
+L'intelligence artificielle regroupe des méthodes permettant aux machines de réaliser des tâches complexes. Elle utilise des données, des algorithmes et des modèles pour reconnaître des images, comprendre des textes et aider à la décision.

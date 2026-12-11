@@ -1,0 +1,1 @@
+Le deep learning utilise des réseaux de neurones comportant plusieurs couches. Ces modèles apprennent des représentations complexes et sont utilisés en vision, reconnaissance vocale et traitement du langage.

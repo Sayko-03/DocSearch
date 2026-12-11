@@ -1,0 +1,1 @@
+La vision par ordinateur analyse les images numériques. Les algorithmes détectent des objets et classent des images. Les réseaux de neurones convolutifs sont souvent employés pour ces tâches.

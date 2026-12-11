@@ -1,0 +1,1 @@
+L'Internet des objets relie des capteurs et appareils au réseau. Les données collectées servent à surveiller les machines, mesurer la température et automatiser des décisions.

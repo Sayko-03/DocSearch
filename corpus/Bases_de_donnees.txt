@@ -1,0 +1,1 @@
+Une base de données organise des informations pour faciliter leur consultation. Les index accélèrent les recherches. Les bases relationnelles utilisent des tables et des requêtes SQL.

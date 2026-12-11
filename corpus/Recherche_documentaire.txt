@@ -1,0 +1,1 @@
+Un moteur de recherche documentaire indexe des textes. Un index inversé associe chaque terme aux documents correspondants. Le modèle TF-IDF et la similarité cosinus permettent de classer les résultats.

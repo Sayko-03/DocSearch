@@ -1,0 +1,1 @@
+Le machine learning est une branche de l'intelligence artificielle. Un modèle apprend à partir de données pour effectuer des prédictions. La séparation des données en entraînement et test permet d'évaluer sa généralisation.

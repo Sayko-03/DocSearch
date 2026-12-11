@@ -1,0 +1,1 @@
+La science des données combine statistiques, programmation et machine learning. Le nettoyage des données précède la visualisation et la modélisation. Les résultats aident à prendre des décisions.

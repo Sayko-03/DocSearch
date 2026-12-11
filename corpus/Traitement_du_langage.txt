@@ -1,0 +1,1 @@
+Le traitement automatique du langage analyse les textes et la parole. La tokenisation découpe les textes en unités. Les applications comprennent la traduction, les assistants et la recherche documentaire.
